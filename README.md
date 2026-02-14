@@ -37,8 +37,3 @@
 
 ###
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=emiliosarges&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=tokyonight&hide_border=false&order=2&custom_title=Linguagens%20que%20eu%20mais%20uso:" height="150" alt="languages graph"  />
-</div>
-
-###
