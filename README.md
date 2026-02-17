@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">Meu nome é Emílio, sou estudante de Engenharia de Software e uso meu perfil no GitHub para compartilhar o que estou estudando. Também atuo como desenvolvedor web full stack desenvolvendo sistemas para o Banco do Brasil.</p>
+<p align="left">Meu nome é Emílio, sou estudante de Engenharia de Software e uso meu perfil no GitHub para compartilhar o que estou estudando. </p>
 
 ###
 
