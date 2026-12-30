@@ -2,8 +2,8 @@
 
 ###
 
-<p align="left">Meu nome é Emílio, sou estudante de Engenharia de Software e uso meu perfil no GitHub para compartilhar o que estou estudando.
-Faço pós-graduação em Sistemas Java pela Universidade Tecnológica Federal do Paraná e também pós-graduação em Arquitetura e Desenvolvimento de sistemas com ênfase em Padrões de Projetos pela Gran Faculdade. Além disso, atualmente sou Desenvolvedor FullStack no Banco do Brasil.
+<p align="left">Meu nome é Emílio, sou Tecnólogo em Redes de Computadores formado pelo Instito Federal do Amapá e estudante do último ano de Engenharia de Software pela Universidade de Franca.
+Também sou pós graduado em Sistemas Java pela Universidade Tecnológica Federal do Paraná e também pós-graduado em Arquitetura e Desenvolvimento de Sistemas pela Gran Faculdade. Além disso, atualmente sou Desenvolvedor Backend Java na Ativos S/A, uma empresa do Banco do Brasil. Uso meu perfil no GitHub para compartilhar o que estou estudando.
 </p>
 
 ###
