@@ -220,7 +220,7 @@ e Flyway.
 ## 📫 Contato
 
 <div align="left">
-  <a href="[https://www.linkedin.com/in/SEU-USUARIO/](https://www.linkedin.com/in/em%C3%ADlio-sarges-428214383/)">
+  <a href="https://www.linkedin.com/in/em%C3%ADlio-sarges-428214383/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://github.com/emiliosarges">
